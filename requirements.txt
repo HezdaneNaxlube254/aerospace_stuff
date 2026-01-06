@@ -1,0 +1,6 @@
+
+International Standard Atmosphere Model
+No external dependencies required
+Optional for development/testing
+numpy>=1.20.0
+matplotlib>=3.5.0
